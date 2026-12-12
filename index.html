@@ -1,284 +1,340 @@
+
 <!DOCTYPE html>
-
 <html lang="fr">
-
 <head>
-
-  <meta charset="UTF-8">
-
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta name="description" content="Portfolio professionnel de Firmin Tendeng, Data Analyst spécialisé en finance et analyse de données.">
-
-  <title>Firmin Ihie Tendeng | Data Analyst / Gestion de Projet Marketing / Digital</title>
-
-  <link rel="stylesheet" href="styles.css">
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio de Firmin Ihié Tendeng : Data Analyst, Finance, Marketing et Gestion de projet 360°.">
+<meta name="theme-color" content="#07111f">
+<title>Firmin Ihié Tendeng | Portfolio professionnel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-  <header>
+<header class="site-header">
+<nav class="nav container">
+<a class="logo" href="#accueil">FT<span>.</span></a>
+<button class="menu-toggle" id="menuToggle">☰</button>
+
+<div class="nav-links" id="navLinks">
+<a href="#accueil">Accueil</a>
+<a href="#apropos">À propos</a>
+<a href="#competences">Compétences</a>
+<a href="#gestion-projet">Projet 360°</a>
+<a href="#data">Data Analysis</a>
+<a href="#formations">Formations</a>
+<a href="#experiences">Expériences</a>
+<a href="#projets">Projets</a>
+<a href="#cv">Mon CV</a>
+<a href="#contact">Contact</a>
+</div>
+<button class="lang-toggle" id="langToggle">FR / EN</button>
+</nav>
+</header>
+
+<main>
+
+<section class="hero" id="accueil">
+<div class="container hero-grid">
+
+<div class="hero-copy">
+<p class="eyebrow">PORTFOLIO PROFESSIONNEL · 2026</p>
+<p class="welcome">BIENVENUE DANS MON UNIVERS PROFESSIONNEL</p>
+
+<h1>FIRMIN IHIÉ <span>TENDENG</span></h1>
+
+<h2>DATA ANALYST | FINANCE & RISK ANALYTICS</h2>
+<p class="hero-tags">MARKETING DIGITAL · GESTION DE PROJET 360°</p>
+
+<p class="hero-intro">
+Transformer les données en informations stratégiques pour améliorer la prise de décision, la performance et la création de valeur.
+</p>
+
+<div class="hero-actions">
+<a href="#cv" class="btn btn-primary">Découvrir mon CV</a>
+<a href="#projets" class="btn btn-outline">Explorer mes projets</a>
+</div>
+
+<p class="hero-location">SÉNÉGAL · DAKAR & ZIGUINCHOR · MOBILITÉ INTERNATIONALE</p>
+</div>
+
+<div class="portrait-wrap">
+<img src="assets/images/firmin-portrait.jpg"
+alt="Portrait professionnel de Firmin Ihié Tendeng"
+class="portrait"
+onerror="this.style.display='none';document.getElementById('portraitFallback').hidden=false;">
+
+<div class="portrait-fallback" id="portraitFallback" hidden>
+<span>FT</span>
+<small>Portrait à ajouter</small>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section container" id="apropos">
+<p class="eyebrow">01 — PROFIL</p>
+<h2>À propos de moi.</h2>
+
+<div class="about-grid">
+<p class="lead">Un profil transversal à la croisée de la donnée, du business et de la gestion de projet.</p>
+
+<div>
+<p>Professionnel disposant de plus de cinq années d'expérience dans le domaine commercial et la relation client, je développe aujourd'hui mon parcours vers les métiers de la Data Analysis.</p>
+
+<p>Mon intérêt porte particulièrement sur la finance, l'analyse du risque de crédit, la Business Intelligence et le pilotage de la performance.</p>
+
+<p>Mon parcours associe le Droit des Affaires, le marketing, la gestion de projet 360° et une formation Data Analyst à l'Université Numérique Cheikh Hamidou Kane.</p>
+</div>
+</div>
+</section>
+
+<section class="section section-alt" id="competences">
+<div class="container">
+<p class="eyebrow">02 — EXPERTISE</p>
+<h2>Mes compétences.</h2>
+
+<div class="card-grid">
+
+<article class="skill-card">
+<h3>Data Analysis</h3>
+<p>Collecte, structuration, nettoyage, préparation, analyse exploratoire et interprétation des données.</p>
+</article>
+
+<article class="skill-card">
+<h3>Business Intelligence</h3>
+<p>Power BI, Microsoft Fabric, visualisation, tableaux de bord, reporting et suivi des KPI.</p>
+</article>
+
+<article class="skill-card">
+<h3>Excel et tableurs</h3>
+<p>Excel avancé, Power Query, tableaux croisés dynamiques et Google Sheets.</p>
+</article>
+
+<article class="skill-card">
+<h3>Finance & Risk Analytics</h3>
+<p>Analyse financière, rentabilité, prévisions et spécialisation en analyse du risque de crédit.</p>
+</article>
+
+<article class="skill-card">
+<h3>Marketing</h3>
+<p>Marketing digital, études de marché, CRM, acquisition, fidélisation et analyse du ROI.</p>
+</article>
+
+<article class="skill-card">
+<h3>Gestion de projet</h3>
+<p>Planification, coordination, organisation, gestion des délais, suivi budgétaire et reporting.</p>
+</article>
+
+<article class="skill-card">
+<h3>Création et organisation</h3>
+<p>Canva, CapCut, Trello et organisation des activités.</p>
+</article>
+
+<article class="skill-card">
+<h3>Programmation</h3>
+<p>SQL et Python : en cours d'apprentissage.</p>
+</article>
+
+</div>
+</div>
+</section>
+
+<section class="section container" id="gestion-projet">
+<p class="eyebrow">03 — MANAGEMENT</p>
+<h2>Gestion de projet Marketing 360°.</h2>
+<p class="section-intro">Domaines de compétences à détailler selon le programme réel de formation.</p>
+
+<div class="project360-grid">
+<article class="outline-card">
+<h3>Cadrage et planification</h3>
+<ul>
+<li>Initiation et cadrage de projet</li>
+<li>Analyse des besoins et objectifs</li>
+<li>Planification stratégique</li>
+<li>Élaboration du plan d'action</li>
+<li>Organisation des ressources</li>
+</ul>
+</article>
+
+<article class="outline-card">
+<h3>Pilotage et coordination</h3>
+<ul>
+<li>Coordination des parties prenantes</li>
+<li>Gestion des délais</li>
+<li>Suivi de l'exécution</li>
+<li>Suivi budgétaire</li>
+<li>Reporting</li>
+</ul>
+</article>
+
+<article class="outline-card">
+<h3>Marketing 360°</h3>
+<ul>
+<li>Stratégie marketing</li>
+<li>Communication digitale</li>
+<li>Marketing omnicanal</li>
+<li>Acquisition et fidélisation</li>
+<li>Création de contenus</li>
+</ul>
+</article>
+
+<article class="outline-card">
+<h3>Mesure et amélioration</h3>
+<ul>
+<li>Définition des KPI</li>
+<li>Mesure des résultats</li>
+<li>Analyse du ROI</li>
+<li>Évaluation des actions</li>
+<li>Amélioration continue</li>
+</ul>
+</article>
+</div>
+</section>
+
+<section class="section section-alt" id="data">
+<div class="container">
+<p class="eyebrow">04 — PARCOURS DATA</p>
+<h2>Data Analysis — Finance & Risk.</h2>
+
+<div class="data-panel">
+<div>
+<span class="status">FORMATION EN COURS</span>
+<h3>Université Numérique Cheikh Hamidou Kane</h3>
+<p>Formation Data Analyst avec orientation Finance & Risk Analytics.</p>
+<p>Depuis avril 2026.</p>
+</div>
+
+<div>
+<h3>Axes de développement</h3>
+<ul>
+<li>Préparation des données</li>
+<li>Analyse et visualisation</li>
+<li>Tableaux de bord Power BI</li>
+<li>Analyse financière</li>
+<li>Risque de crédit</li>
+<li>SQL et Python en apprentissage</li>
+</ul>
+</div>
+</div>
+
+<div class="coming-grid">
+<article class="mini-card"><h3>Tableaux de bord</h3><p>Emplacement pour les futurs travaux Power BI et Excel.</p></article>
+<article class="mini-card"><h3>Études de cas</h3><p>Analyses et exercices de formation.</p></article>
+<article class="mini-card"><h3>Programmation</h3><p>Progression SQL et Python.</p></article>
+</div>
+</div>
+</section>
+
+<section class="section container" id="formations">
+<p class="eyebrow">05 — APPRENTISSAGE</p>
+<h2>Formations et certifications.</h2>
+
+<div class="document-grid">
+<article class="document-card"><h3>Droit des Affaires</h3><p>Niveau Licence 1.</p><span>Document à ajouter</span></article>
+<article class="document-card"><h3>Gestion de projet 360°</h3><p>Certification · 2026.</p><span>Document à ajouter</span></article>
+<article class="document-card"><h3>Marketing</h3><p>Certification · 2026.</p><span>Document à ajouter</span></article>
+<article class="document-card"><h3>Data Analyst Finance & Risk</h3><p>UN-CHK · En cours.</p><span>Formation en cours</span></article>
+<article class="document-card"><h3>Marketing Digital</h3><p>OIF · 2025.</p><span>Document à ajouter</span></article>
+<article class="document-card"><h3>Creative Enterprise Programme</h3><p>British Council · 2019.</p><span>Document à ajouter</span></article>
+</div>
+</section>
+
+<section class="section section-alt" id="experiences">
+<div class="container">
+<p class="eyebrow">06 — EXPÉRIENCE</p>
+<h2>Mon parcours professionnel.</h2>
+
+<div class="timeline">
+<article>
+<div><span>JUIN 2024 — PRÉSENT</span></div>
+<div><h3>SILECKEN AGROBUSINESS</h3><p>Cofondateur</p><p>Développement d'un projet entrepreneurial agropastoral en Casamance.</p></div>
+</article>
+
+<article>
+<div><span>AVRIL 2022 — MAI 2024</span></div>
+<div><h3>IBEX SÉNÉGAL</h3><p>Responsable commercial / marketing</p></div>
+</article>
+
+<article>
+<div><span>DÉCEMBRE 2019 — SEPTEMBRE 2021</span></div>
+<div><h3>FREE SÉNÉGAL</h3><p>Commercial B2B</p></div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="section container" id="projets">
+<p class="eyebrow">07 — RÉALISATIONS</p>
+<h2>Mes projets.</h2>
+
+<div class="project-grid">
+<article class="project-card">
+<h3>SILECKEN FARM</h3>
+<p>Projet entrepreneurial agropastoral en Casamance.</p>
+</article>
+
+<article class="project-card">
+<h3>OPUS MARKETING</h3>
+<p>Projet de veille, communication et production de contenus.</p>
+</article>
+
+<article class="project-card">
+<h3>SUNU KASA</h3>
+<p>Projet de logistique frigorifique et de transport de produits périssables.</p>
+</article>
+
+<article class="project-card">
+<h3>PROJETS DATA</h3>
+<p>Espace réservé aux analyses, tableaux de bord et études de cas à venir.</p>
+</article>
+</div>
+</section>
+
+<section class="section section-alt" id="travaux">
+<div class="container">
+<p class="eyebrow">08 — ÉVOLUTION</p>
+<h2>Travaux en cours.</h2>
+<div class="coming-grid">
+<article class="mini-card"><h3>Data Analysis</h3><p>Formation et travaux pratiques.</p></article>
+<article class="mini-card"><h3>Marketing 360°</h3><p>Documentation des compétences et projets.</p></article>
+<article class="mini-card"><h3>Portfolio</h3><p>Ajout progressif des réalisations.</p></article>
+</div>
+</div>
+</section>
+
+<section class="section container" id="cv">
+<p class="eyebrow">09 — CANDIDATURE</p>
+<h2>Mon CV.</h2>
+
+<div class="cv-grid">
+<article class="cv-card"><h3>Data Analysis & Finance</h3><p>CV orienté Data et finance.</p><button disabled>PDF à ajouter</button></article>
+<article class="cv-card"><h3>Marketing & Commercial</h3><p>CV orienté marketing et développement commercial.</p><button disabled>PDF à ajouter</button></article>
+<article class="cv-card"><h3>Gestion de projet & Reporting</h3><p>CV orienté gestion et pilotage.</p><button disabled>PDF à ajouter</button></article>
+</div>
+</section>
+
+<section class="section contact-section" id="contact">
+<div class="container">
+<p class="eyebrow">10 — CONTACT</p>
+<h2>Échangeons sur vos projets.</h2>
+<p>Ouvert aux opportunités professionnelles et aux collaborations.</p>
+<a class="btn btn-primary" href="https://github.com/firmentendeng-jpg">Mon GitHub</a>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>© <span id="year"></span> Firmin Ihié Tendeng · Portfolio professionnel</p>
+<a href="#accueil">Retour en haut ↑</a>
+</footer>
 
-    <nav class="container">
-
-      <a class="logo" href="#">FT<span>.</span></a>
-
-      <div class="nav-links">
-
-        <a href="#apropos">À propos</a>
-
-        <a href="#competences">Compétences</a>
-
-        <a href="#projets">Projets</a>
-
-        <a href="#contact">Contact</a>
-
-      </div>
-
-    </nav>
-
-  </header>
-
-  <main>
-
-    <section class="hero container">
-
-      <p class="eyebrow">PORTFOLIO PROFESSIONNEL</p>
-
-      <h1>Firmin Ihié <span>TENDENG</span></h1>
-
-      <h2>Data Analyst | Finance & Risk Analytics</h2>
-
-      <p class="intro">
-
-        J'exploite les données pour comprendre les enjeux,
-
-        mesurer la performance et accompagner la prise de décision.
-
-        Mon intérêt porte particulièrement sur la finance,
-
-        l'analyse du risque et les données opérationnelles.
-
-      </p>
-
-      <div class="actions">
-
-        <a class="button" href="#projets">Découvrir mes projets</a>
-
-        <a class="button secondary" href="#contact">Me contacter</a>
-
-      </div>
-
-      <p class="location">Dakar & Ziguinchor · Sénégal</p>
-
-    </section>
-
-    <section id="apropos" class="section container">
-
-      <p class="eyebrow">01 — PROFIL</p>
-
-      <h2>À propos de moi</h2>
-
-      <p>
-
-        Professionnel avec plus de cinq années d'expérience dans
-
-        les domaines commercial, relation client et stratégie marketing,
-
-        je développe aujourd'hui mon expertise en Data Analysis.
-
-        Ma formation en droit des affaires et mon expérience terrain
-
-        me permettent de relier les données aux réalités économiques
-
-        et aux objectifs des organisations.
-
-      </p>
-
-    </section>
-
-    <section id="competences" class="section container">
-
-      <p class="eyebrow">02 — EXPERTISE</p>
-
-      <h2>Compétences</h2>
-
-      <div class="cards">
-
-        <article class="card">
-
-          <h3>Data Analysis</h3>
-
-          <p>Analyse de données, Excel avancé, Power Query, reporting et KPI.</p>
-
-        </article>
-
-        <article class="card">
-
-          <h3>Business Intelligence</h3>
-
-          <p>Power BI, tableaux de bord, visualisation et suivi de performance.</p>
-
-        </article>
-
-        <article class="card">
-
-          <h3>Finance & Risque</h3>
-
-          <p>Analyse financière, rentabilité et intérêt pour le risque de crédit.</p>
-
-        </article>
-
-        <article class="card">
-
-          <h3>Business & Marketing</h3>
-
-          <p>CRM, stratégie commerciale, marketing digital et analyse du ROI.</p>
-
-        </article>
-
-      </div>
-
-    </section>
-
-    <section id="projets" class="section container">
-
-      <p class="eyebrow">03 — RÉALISATIONS</p>
-
-      <h2>Projets & domaines d'intérêt</h2>
-
-      <div class="cards">
-
-        <article class="card">
-
-          <h3>Suivi de performance opérationnelle</h3>
-
-          <p>Expérience autour du suivi des stocks, des indicateurs et de l'optimisation des activités chez Silecken Agrobusiness.</p>
-
-          <span class="tag">Expérience professionnelle</span>
-
-        </article>
-
-        <article class="card">
-
-          <h3>Analyse du risque de crédit</h3>
-
-          <p>Développement de compétences en analyse financière et exploration des facteurs de risque de crédit.</p>
-
-          <span class="tag">Domaine d'intérêt</span>
-
-        </article>
-
-        <article class="card">
-
-          <h3>Analyse des données ferroviaires</h3>
-
-          <p>Intérêt pour l'analyse des opérations, la ponctualité, les performances et les indicateurs ferroviaires.</p>
-
-          <span class="tag">Domaine d'intérêt</span>
-
-        </article>
-
-      </div>
-
-    </section>
-
-    <section class="section container">
-
-      <p class="eyebrow">04 — PARCOURS</p>
-
-      <h2>Expériences professionnelles</h2>
-
-      <div class="timeline">
-
-        <article>
-
-          <h3>Silecken Agrobusiness</h3>
-
-          <p>Co-fondateur — Direction commerciale, logistique & Data</p>
-
-          <span>Juin 2024 – Présent</span>
-
-        </article>
-
-        <article>
-
-          <h3>IBEX Sénégal</h3>
-
-          <p>Responsable commercial et stratégie marketing</p>
-
-          <span>Avril 2022 – Mai 2024</span>
-
-        </article>
-
-        <article>
-
-          <h3>Free Sénégal</h3>
-
-          <p>Commercial B2B — Account Executive</p>
-
-          <span>Décembre 2019 – Septembre 2021</span>
-
-        </article>
-
-      </div>
-
-    </section>
-
-    <section class="section container">
-
-      <p class="eyebrow">05 — FORMATION</p>
-
-      <h2>Formation académique</h2>
-
-      <div class="card">
-
-        <h3>Data Analysis — Finance & Risk</h3>
-
-        <p>Université Numérique Cheikh Hamidou Kane</p>
-
-        <span>Depuis avril 2026 · En cours</span>
-
-      </div>
-
-      <div class="card">
-
-        <h3>Licence en Droit des Affaires</h3>
-
-        <p>Formation juridique et compréhension de l'environnement des affaires.</p>
-
-      </div>
-
-    </section>
-
-    <section id="contact" class="section container">
-
-      <p class="eyebrow">06 — CONTACT</p>
-
-      <h2>Construisons ensemble</h2>
-
-      <p>Vous avez un projet, une opportunité ou une collaboration à proposer ?</p>
-
-      <p>Retrouvez-moi sur GitHub :</p>
-
-      <a href="https://github.com/firmentendeng-jpg" target="_blank" rel="noopener">
-
-        github.com/firmentendeng-jpg
-
-      </a>
-
-    </section>
-
-  </main>
-
-  <footer>
-
-    <p>©️ 2026 Firmin Tendeng — Portfolio professionnel</p>
-
-  </footer>
 <script src="script.js"></script>
 </body>
 </html>
 
-</html>

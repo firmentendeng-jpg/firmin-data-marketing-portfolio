@@ -40,14 +40,6 @@ document.addEventListener("DOMContentLoaded", function () {
     yearElement.textContent = new Date().getFullYear();
   }
 
-  // BOUTON DE LANGUE : VERSION ANGLAISE À PRÉPARER
-  const langToggle = document.getElementById("langToggle");
-
-  if (langToggle) {
-    langToggle.addEventListener("click", function () {
-      alert("La version anglaise du portfolio sera bientôt disponible.");
-    });
-  }
 
   // ANIMATION DOUCE À L'APPARITION DES SECTIONS
   const sections = document.querySelectorAll(".section, .hero");

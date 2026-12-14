@@ -675,6 +675,7 @@ button {
   border-radius: 0 10px 10px 0;
 }
 
+
 /* RESPONSIVE — ABOUT */
 
 @media (max-width: 900px) {
@@ -713,17 +714,12 @@ button {
     padding: 22px;
   }
 
-  .about-intro-main h3 {
-    font-size: 30px;
-  }
-}
-
   .about-intro-main {
     padding: 25px;
   }
 
-  .about-expertise {
-    grid-template-columns: 1fr 1fr;
+  .about-intro-main h3 {
+    font-size: 30px;
   }
 
   .about-block-wide {
@@ -731,13 +727,8 @@ button {
   }
 }
 
-@media (max-width: 480px) {
-  .about-expertise {
-    grid-template-columns: 1fr;
-  }
-}
-
 /* SKILLS — PREMIUM DESIGN */
+
 
 .skills-intro {
   max-width: 650px;

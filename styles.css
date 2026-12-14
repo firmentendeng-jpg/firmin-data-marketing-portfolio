@@ -526,6 +526,9 @@ button {
 
 /* ABOUT — PREMIUM PROFILE */
 
+
+/* ABOUT SECTION — PRESENTATION */
+
 .about-intro {
   display: grid;
   grid-template-columns: 1.6fr 0.8fr;
@@ -538,15 +541,15 @@ button {
 .about-stat,
 .about-block {
   background: linear-gradient(145deg, #101d31, #0b1424);
-  border: 1px solid rgba(74, 211, 232, 0.14);
-  border-radius: 16px;
+  border: 1px solid rgba(74, 211, 232, 0.16);
+  border-radius: 18px;
 }
 
 .about-intro-main {
   padding: 38px;
 }
 
-.about-tag,
+.about-label,
 .about-number {
   color: #43d5e8;
   font-size: 11px;
@@ -561,18 +564,15 @@ button {
   line-height: 1.15;
 }
 
-.about-intro-main h3 span {
-  color: #43d5e8;
-}
-
 .about-intro-main p,
 .about-block p {
   color: #aab8c9;
   line-height: 1.85;
 }
 
-.about-intro-side {
+.about-stats {
   display: grid;
+  grid-template-rows: 1fr 1fr;
   gap: 18px;
 }
 
@@ -604,10 +604,12 @@ button {
 
 .about-block {
   padding: 28px;
+  min-width: 0;
 }
 
 .about-block h3 {
   font-size: 21px;
+  line-height: 1.4;
   margin: 16px 0;
 }
 
@@ -636,7 +638,7 @@ button {
 
 .about-expertise {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 14px;
 }
 
@@ -644,6 +646,7 @@ button {
   padding: 18px;
   border-left: 2px solid #43d5e8;
   background: rgba(67, 213, 232, 0.045);
+  min-width: 0;
 }
 
 .about-expertise strong,
@@ -672,11 +675,48 @@ button {
   border-radius: 0 10px 10px 0;
 }
 
+/* RESPONSIVE — ABOUT */
+
+@media (max-width: 900px) {
+  .about-expertise {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 768px) {
   .about-intro,
   .about-details {
     grid-template-columns: 1fr;
   }
+
+  .about-stats {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+  }
+
+  .about-intro-main {
+    padding: 28px;
+  }
+
+  .about-block {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 520px) {
+  .about-stats,
+  .about-expertise {
+    grid-template-columns: 1fr;
+  }
+
+  .about-stat {
+    padding: 22px;
+  }
+
+  .about-intro-main h3 {
+    font-size: 30px;
+  }
+}
 
   .about-intro-main {
     padding: 25px;

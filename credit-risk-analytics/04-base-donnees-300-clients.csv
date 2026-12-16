@@ -1,0 +1,301 @@
+﻿client_id,credit_id,age,sexe,region,secteur_activite,anciennete_client_mois,montant_credit_fcfa,date_octroi,duree_credit_mois,taux_interet_annuel_pct,objet_credit,montant_rembourse_principal_fcfa,encours_restant_fcfa,jours_retard,statut_credit,date_observation,taux_remboursement_pct,credit_en_retard,credit_PAR30,credit_en_defaut
+CLI-0001,CRD-0001,49,Femme,Kolda,Commerce,38,250000,2025-01-26,24,16.88,Fonds de roulement,92520,157480,0,À jour,2025-12-31,37.01,Non,Non,Non
+CLI-0002,CRD-0002,51,Homme,Dakar,Agriculture,25,1000000,2025-07-05,18,21.59,Transformation,664006,335994,0,À jour,2025-12-31,66.4,Non,Non,Non
+CLI-0003,CRD-0003,63,Homme,Ziguinchor,Agriculture,59,400000,2025-11-28,18,20.76,Équipement,218602,181398,0,À jour,2025-12-31,54.65,Non,Non,Non
+CLI-0004,CRD-0004,50,Homme,Sédhiou,Commerce,87,250000,2025-09-13,9,17.26,Production,140612,109388,0,À jour,2025-12-31,56.24,Non,Non,Non
+CLI-0005,CRD-0005,65,Femme,Ziguinchor,Commerce,23,100000,2025-06-26,6,15.67,Équipement,43943,56057,0,À jour,2025-12-31,43.94,Non,Non,Non
+CLI-0006,CRD-0006,22,Homme,Kolda,Commerce,3,400000,2025-04-11,9,18.0,Fonds de roulement,146374,253626,4,Retard 1-30 jours,2025-12-31,36.59,Oui,Non,Non
+CLI-0007,CRD-0007,25,Femme,Ziguinchor,Services,16,500000,2025-12-22,18,22.77,Développement d'activité,178026,321974,0,À jour,2025-12-31,35.61,Non,Non,Non
+CLI-0008,CRD-0008,31,Homme,Kaolack,Élevage,17,750000,2025-10-16,18,22.18,Développement d'activité,446239,303761,0,À jour,2025-12-31,59.5,Non,Non,Non
+CLI-0009,CRD-0009,22,Homme,Thiès,Commerce,85,500000,2025-02-26,12,13.16,Équipement,252292,247708,0,À jour,2025-12-31,50.46,Non,Non,Non
+CLI-0010,CRD-0010,65,Femme,Ziguinchor,Élevage,109,300000,2025-10-20,18,17.87,Développement d'activité,98902,201098,79,Retard 31-90 jours,2025-12-31,32.97,Oui,Oui,Non
+CLI-0011,CRD-0011,55,Homme,Kolda,Agriculture,81,100000,2025-07-19,15,12.4,Production,42638,57362,38,Retard 31-90 jours,2025-12-31,42.64,Oui,Oui,Non
+CLI-0012,CRD-0012,46,Homme,Dakar,Commerce,62,750000,2025-03-01,18,15.83,Fonds de roulement,130839,619161,107,Défaut (>90 jours),2025-12-31,17.45,Oui,Oui,Oui
+CLI-0013,CRD-0013,26,Femme,Kolda,Transformation,44,200000,2025-07-02,15,15.41,Fonds de roulement,113962,86038,0,À jour,2025-12-31,56.98,Non,Non,Non
+CLI-0014,CRD-0014,50,Homme,Kolda,Commerce,53,500000,2025-05-08,9,19.81,Fonds de roulement,209804,290196,5,Retard 1-30 jours,2025-12-31,41.96,Oui,Non,Non
+CLI-0015,CRD-0015,65,Homme,Thiès,Commerce,20,300000,2025-03-10,12,14.23,Fonds de roulement,89772,210228,0,À jour,2025-12-31,29.92,Non,Non,Non
+CLI-0016,CRD-0016,62,Femme,Kolda,Commerce,79,300000,2025-12-17,15,20.89,Production,264376,35624,0,À jour,2025-12-31,88.13,Non,Non,Non
+CLI-0017,CRD-0017,52,Homme,Ziguinchor,Artisanat,111,150000,2025-03-04,6,14.12,Fonds de roulement,76620,73380,0,À jour,2025-12-31,51.08,Non,Non,Non
+CLI-0018,CRD-0018,43,Homme,Ziguinchor,Services,28,200000,2025-05-16,12,12.2,Développement d'activité,132842,67158,0,À jour,2025-12-31,66.42,Non,Non,Non
+CLI-0019,CRD-0019,58,Femme,Dakar,Agriculture,30,400000,2025-11-16,12,22.7,Transformation,362380,37620,0,À jour,2025-12-31,90.6,Non,Non,Non
+CLI-0020,CRD-0020,64,Homme,Thiès,Commerce,32,1000000,2025-07-27,18,16.84,Fonds de roulement,755494,244506,0,À jour,2025-12-31,75.55,Non,Non,Non
+CLI-0021,CRD-0021,50,Homme,Thiès,Commerce,107,200000,2025-12-09,6,14.31,Transformation,55194,144806,0,À jour,2025-12-31,27.6,Non,Non,Non
+CLI-0022,CRD-0022,43,Homme,Ziguinchor,Artisanat,71,400000,2025-09-30,15,17.52,Fonds de roulement,266942,133058,0,À jour,2025-12-31,66.74,Non,Non,Non
+CLI-0023,CRD-0023,59,Femme,Dakar,Artisanat,25,300000,2025-09-24,18,23.87,Développement d'activité,82889,217111,0,À jour,2025-12-31,27.63,Non,Non,Non
+CLI-0024,CRD-0024,43,Femme,Kolda,Agriculture,108,300000,2025-07-24,6,23.87,Fonds de roulement,227999,72001,0,À jour,2025-12-31,76.0,Non,Non,Non
+CLI-0025,CRD-0025,63,Femme,Thiès,Commerce,89,150000,2025-06-01,12,17.54,Fonds de roulement,123263,26737,0,À jour,2025-12-31,82.18,Non,Non,Non
+CLI-0026,CRD-0026,36,Femme,Ziguinchor,Élevage,37,400000,2025-09-14,6,19.86,Transformation,221636,178364,0,À jour,2025-12-31,55.41,Non,Non,Non
+CLI-0027,CRD-0027,39,Femme,Dakar,Commerce,110,200000,2025-08-30,15,20.59,Développement d'activité,124296,75704,20,Retard 1-30 jours,2025-12-31,62.15,Oui,Non,Non
+CLI-0028,CRD-0028,42,Homme,Sédhiou,Services,91,250000,2025-04-15,18,14.58,Transformation,145354,104646,0,À jour,2025-12-31,58.14,Non,Non,Non
+CLI-0029,CRD-0029,25,Femme,Ziguinchor,Transformation,46,100000,2025-11-10,18,18.53,Production,55984,44016,14,Retard 1-30 jours,2025-12-31,55.98,Oui,Non,Non
+CLI-0030,CRD-0030,44,Homme,Sédhiou,Commerce,85,300000,2025-06-12,15,16.78,Transformation,79712,220288,76,Retard 31-90 jours,2025-12-31,26.57,Oui,Oui,Non
+CLI-0031,CRD-0031,37,Femme,Kolda,Artisanat,114,250000,2025-02-21,12,16.6,Fonds de roulement,211830,38170,0,À jour,2025-12-31,84.73,Non,Non,Non
+CLI-0032,CRD-0032,45,Homme,Thiès,Agriculture,89,400000,2025-11-25,6,17.71,Production,178217,221783,0,À jour,2025-12-31,44.55,Non,Non,Non
+CLI-0033,CRD-0033,55,Femme,Saint-Louis,Services,6,1000000,2025-10-11,18,23.31,Développement d'activité,938666,61334,0,À jour,2025-12-31,93.87,Non,Non,Non
+CLI-0034,CRD-0034,25,Homme,Sédhiou,Agriculture,87,300000,2025-01-17,24,15.23,Développement d'activité,283042,16958,0,À jour,2025-12-31,94.35,Non,Non,Non
+CLI-0035,CRD-0035,22,Femme,Kaolack,Élevage,117,400000,2025-05-09,15,13.62,Fonds de roulement,308188,91812,0,À jour,2025-12-31,77.05,Non,Non,Non
+CLI-0036,CRD-0036,31,Femme,Ziguinchor,Services,114,100000,2025-11-11,18,15.35,Équipement,16790,83210,32,Retard 31-90 jours,2025-12-31,16.79,Oui,Oui,Non
+CLI-0037,CRD-0037,28,Femme,Thiès,Commerce,53,200000,2025-10-12,18,22.95,Production,95984,104016,46,Retard 31-90 jours,2025-12-31,47.99,Oui,Oui,Non
+CLI-0038,CRD-0038,39,Femme,Saint-Louis,Artisanat,63,250000,2025-06-05,12,15.8,Développement d'activité,48596,201404,159,Défaut (>90 jours),2025-12-31,19.44,Oui,Oui,Oui
+CLI-0039,CRD-0039,36,Homme,Saint-Louis,Élevage,67,750000,2025-04-27,9,17.32,Production,587600,162400,0,À jour,2025-12-31,78.35,Non,Non,Non
+CLI-0040,CRD-0040,46,Femme,Ziguinchor,Élevage,22,250000,2025-07-22,9,22.45,Production,99193,150807,62,Retard 31-90 jours,2025-12-31,39.68,Oui,Oui,Non
+CLI-0041,CRD-0041,28,Homme,Saint-Louis,Agriculture,43,500000,2025-11-10,6,14.85,Équipement,407186,92814,0,À jour,2025-12-31,81.44,Non,Non,Non
+CLI-0042,CRD-0042,50,Homme,Kaolack,Services,111,500000,2025-04-12,12,13.72,Développement d'activité,245012,254988,0,À jour,2025-12-31,49.0,Non,Non,Non
+CLI-0043,CRD-0043,28,Homme,Sédhiou,Agriculture,45,250000,2025-05-15,15,13.13,Équipement,71080,178920,0,À jour,2025-12-31,28.43,Non,Non,Non
+CLI-0044,CRD-0044,45,Femme,Dakar,Services,61,400000,2025-10-23,18,16.04,Production,120110,279890,12,Retard 1-30 jours,2025-12-31,30.03,Oui,Non,Non
+CLI-0045,CRD-0045,37,Homme,Thiès,Agriculture,83,250000,2025-08-24,18,15.06,Transformation,167443,82557,0,À jour,2025-12-31,66.98,Non,Non,Non
+CLI-0046,CRD-0046,30,Femme,Thiès,Commerce,116,200000,2025-08-22,12,17.03,Fonds de roulement,50511,149489,0,À jour,2025-12-31,25.26,Non,Non,Non
+CLI-0047,CRD-0047,22,Homme,Kolda,Agriculture,55,300000,2025-04-11,24,15.21,Équipement,257181,42819,0,À jour,2025-12-31,85.73,Non,Non,Non
+CLI-0048,CRD-0048,32,Femme,Saint-Louis,Commerce,50,400000,2025-04-09,12,23.82,Fonds de roulement,211492,188508,75,Retard 31-90 jours,2025-12-31,52.87,Oui,Oui,Non
+CLI-0049,CRD-0049,65,Homme,Dakar,Services,47,200000,2025-02-15,6,20.39,Développement d'activité,90228,109772,16,Retard 1-30 jours,2025-12-31,45.11,Oui,Non,Non
+CLI-0050,CRD-0050,36,Femme,Sédhiou,Services,95,300000,2025-04-16,9,23.57,Fonds de roulement,231046,68954,9,Retard 1-30 jours,2025-12-31,77.02,Oui,Non,Non
+CLI-0051,CRD-0051,59,Homme,Kolda,Commerce,75,200000,2025-12-09,12,23.71,Équipement,54139,145861,0,À jour,2025-12-31,27.07,Non,Non,Non
+CLI-0052,CRD-0052,43,Homme,Saint-Louis,Artisanat,110,300000,2025-01-12,18,14.14,Production,167984,132016,0,À jour,2025-12-31,55.99,Non,Non,Non
+CLI-0053,CRD-0053,52,Homme,Thiès,Transformation,100,300000,2025-12-04,9,15.67,Développement d'activité,108912,191088,0,À jour,2025-12-31,36.3,Non,Non,Non
+CLI-0054,CRD-0054,43,Homme,Kaolack,Agriculture,10,150000,2025-08-30,18,19.96,Production,73818,76182,0,À jour,2025-12-31,49.21,Non,Non,Non
+CLI-0055,CRD-0055,39,Homme,Sédhiou,Artisanat,62,400000,2025-05-29,24,19.75,Développement d'activité,327854,72146,0,À jour,2025-12-31,81.96,Non,Non,Non
+CLI-0056,CRD-0056,28,Homme,Thiès,Commerce,44,1000000,2025-10-24,18,23.5,Transformation,365897,634103,28,Retard 1-30 jours,2025-12-31,36.59,Oui,Non,Non
+CLI-0057,CRD-0057,21,Homme,Thiès,Agriculture,48,200000,2025-05-03,18,20.58,Production,111796,88204,0,À jour,2025-12-31,55.9,Non,Non,Non
+CLI-0058,CRD-0058,30,Homme,Thiès,Agriculture,119,500000,2025-03-22,12,22.81,Développement d'activité,50119,449881,92,Défaut (>90 jours),2025-12-31,10.02,Oui,Oui,Oui
+CLI-0059,CRD-0059,41,Homme,Thiès,Artisanat,83,400000,2025-07-24,24,22.35,Transformation,318256,81744,0,À jour,2025-12-31,79.56,Non,Non,Non
+CLI-0060,CRD-0060,24,Femme,Ziguinchor,Élevage,29,300000,2025-11-07,15,12.8,Équipement,154526,145474,32,Retard 31-90 jours,2025-12-31,51.51,Oui,Oui,Non
+CLI-0061,CRD-0061,39,Homme,Dakar,Transformation,75,1000000,2025-06-04,9,18.94,Production,282686,717314,0,À jour,2025-12-31,28.27,Non,Non,Non
+CLI-0062,CRD-0062,26,Femme,Thiès,Commerce,106,1000000,2025-02-13,12,12.19,Développement d'activité,886002,113998,0,À jour,2025-12-31,88.6,Non,Non,Non
+CLI-0063,CRD-0063,58,Homme,Saint-Louis,Transformation,86,300000,2025-11-26,12,17.21,Développement d'activité,144839,155161,0,À jour,2025-12-31,48.28,Non,Non,Non
+CLI-0064,CRD-0064,36,Homme,Dakar,Commerce,25,300000,2025-05-15,12,15.49,Production,124744,175256,0,À jour,2025-12-31,41.58,Non,Non,Non
+CLI-0065,CRD-0065,27,Homme,Kaolack,Élevage,97,300000,2025-07-12,12,19.47,Production,169146,130854,0,À jour,2025-12-31,56.38,Non,Non,Non
+CLI-0066,CRD-0066,64,Homme,Ziguinchor,Commerce,25,400000,2025-06-24,12,19.21,Développement d'activité,276049,123951,0,À jour,2025-12-31,69.01,Non,Non,Non
+CLI-0067,CRD-0067,60,Femme,Ziguinchor,Transformation,109,200000,2025-07-29,18,13.53,Fonds de roulement,99598,100402,0,À jour,2025-12-31,49.8,Non,Non,Non
+CLI-0068,CRD-0068,43,Homme,Thiès,Agriculture,74,200000,2025-02-15,24,23.18,Équipement,50591,149409,117,Défaut (>90 jours),2025-12-31,25.3,Oui,Oui,Oui
+CLI-0069,CRD-0069,31,Homme,Thiès,Artisanat,54,500000,2025-10-02,15,16.55,Transformation,430453,69547,0,À jour,2025-12-31,86.09,Non,Non,Non
+CLI-0070,CRD-0070,31,Femme,Kaolack,Services,51,200000,2025-11-03,15,15.2,Développement d'activité,58355,141645,1,Retard 1-30 jours,2025-12-31,29.18,Oui,Non,Non
+CLI-0071,CRD-0071,36,Femme,Saint-Louis,Commerce,74,750000,2025-12-23,12,21.2,Transformation,302923,447077,0,À jour,2025-12-31,40.39,Non,Non,Non
+CLI-0072,CRD-0072,37,Homme,Dakar,Agriculture,36,300000,2025-02-23,12,14.53,Production,108018,191982,0,À jour,2025-12-31,36.01,Non,Non,Non
+CLI-0073,CRD-0073,49,Homme,Kolda,Commerce,110,300000,2025-08-12,12,16.84,Fonds de roulement,87267,212733,0,À jour,2025-12-31,29.09,Non,Non,Non
+CLI-0074,CRD-0074,55,Femme,Dakar,Agriculture,15,500000,2025-03-06,6,20.27,Transformation,355413,144587,0,À jour,2025-12-31,71.08,Non,Non,Non
+CLI-0075,CRD-0075,24,Femme,Ziguinchor,Agriculture,2,250000,2025-12-15,12,23.29,Transformation,206901,43099,0,À jour,2025-12-31,82.76,Non,Non,Non
+CLI-0076,CRD-0076,49,Femme,Dakar,Services,66,200000,2025-07-19,15,13.12,Fonds de roulement,159471,40529,0,À jour,2025-12-31,79.74,Non,Non,Non
+CLI-0077,CRD-0077,59,Femme,Ziguinchor,Élevage,47,400000,2025-09-09,18,18.2,Fonds de roulement,364511,35489,0,À jour,2025-12-31,91.13,Non,Non,Non
+CLI-0078,CRD-0078,34,Homme,Dakar,Commerce,60,250000,2025-03-02,9,16.4,Équipement,194660,55340,0,À jour,2025-12-31,77.86,Non,Non,Non
+CLI-0079,CRD-0079,52,Homme,Thiès,Commerce,79,200000,2025-11-21,9,16.03,Équipement,84918,115082,0,À jour,2025-12-31,42.46,Non,Non,Non
+CLI-0080,CRD-0080,36,Homme,Kolda,Élevage,33,200000,2025-09-13,12,21.28,Développement d'activité,88238,111762,23,Retard 1-30 jours,2025-12-31,44.12,Oui,Non,Non
+CLI-0081,CRD-0081,45,Homme,Ziguinchor,Agriculture,31,400000,2025-01-20,12,13.82,Fonds de roulement,313443,86557,0,À jour,2025-12-31,78.36,Non,Non,Non
+CLI-0082,CRD-0082,30,Femme,Ziguinchor,Commerce,25,300000,2025-03-08,9,21.27,Fonds de roulement,118891,181109,0,À jour,2025-12-31,39.63,Non,Non,Non
+CLI-0083,CRD-0083,33,Femme,Dakar,Commerce,9,500000,2025-06-02,9,23.39,Équipement,132437,367563,4,Retard 1-30 jours,2025-12-31,26.49,Oui,Non,Non
+CLI-0084,CRD-0084,33,Homme,Sédhiou,Commerce,85,300000,2025-02-18,6,12.43,Production,167456,132544,0,À jour,2025-12-31,55.82,Non,Non,Non
+CLI-0085,CRD-0085,32,Femme,Kolda,Commerce,49,500000,2025-07-12,6,22.22,Développement d'activité,47044,452956,107,Défaut (>90 jours),2025-12-31,9.41,Oui,Oui,Oui
+CLI-0086,CRD-0086,26,Homme,Sédhiou,Commerce,16,200000,2025-01-13,12,18.34,Développement d'activité,81795,118205,0,À jour,2025-12-31,40.9,Non,Non,Non
+CLI-0087,CRD-0087,24,Homme,Ziguinchor,Agriculture,66,150000,2025-08-07,12,18.26,Équipement,123187,26813,0,À jour,2025-12-31,82.12,Non,Non,Non
+CLI-0088,CRD-0088,63,Homme,Dakar,Commerce,5,200000,2025-02-05,12,13.43,Production,92073,107927,0,À jour,2025-12-31,46.04,Non,Non,Non
+CLI-0089,CRD-0089,46,Homme,Kaolack,Agriculture,63,200000,2025-05-05,12,21.49,Équipement,63949,136051,0,À jour,2025-12-31,31.97,Non,Non,Non
+CLI-0090,CRD-0090,63,Homme,Dakar,Élevage,16,400000,2025-01-19,6,17.06,Transformation,196099,203901,0,À jour,2025-12-31,49.02,Non,Non,Non
+CLI-0091,CRD-0091,39,Homme,Kaolack,Agriculture,64,750000,2025-07-04,15,17.29,Transformation,264018,485982,10,Retard 1-30 jours,2025-12-31,35.2,Oui,Non,Non
+CLI-0092,CRD-0092,49,Homme,Dakar,Artisanat,52,750000,2025-09-16,12,12.18,Fonds de roulement,524899,225101,21,Retard 1-30 jours,2025-12-31,69.99,Oui,Non,Non
+CLI-0093,CRD-0093,40,Homme,Thiès,Commerce,27,400000,2025-05-23,12,16.75,Production,280979,119021,0,À jour,2025-12-31,70.24,Non,Non,Non
+CLI-0094,CRD-0094,53,Homme,Saint-Louis,Élevage,95,150000,2025-04-06,24,15.13,Équipement,85156,64844,0,À jour,2025-12-31,56.77,Non,Non,Non
+CLI-0095,CRD-0095,24,Homme,Kaolack,Agriculture,62,300000,2025-02-13,18,13.62,Production,91646,208354,46,Retard 31-90 jours,2025-12-31,30.55,Oui,Oui,Non
+CLI-0096,CRD-0096,45,Femme,Dakar,Commerce,7,400000,2025-03-08,18,15.73,Transformation,242657,157343,0,À jour,2025-12-31,60.66,Non,Non,Non
+CLI-0097,CRD-0097,40,Femme,Ziguinchor,Agriculture,114,750000,2025-11-04,18,22.11,Production,478170,271830,0,À jour,2025-12-31,63.76,Non,Non,Non
+CLI-0098,CRD-0098,55,Femme,Thiès,Services,68,250000,2025-08-05,24,14.29,Développement d'activité,159121,90879,0,À jour,2025-12-31,63.65,Non,Non,Non
+CLI-0099,CRD-0099,48,Homme,Kaolack,Commerce,100,200000,2025-11-27,12,15.59,Équipement,37492,162508,83,Retard 31-90 jours,2025-12-31,18.75,Oui,Oui,Non
+CLI-0100,CRD-0100,56,Homme,Thiès,Commerce,80,150000,2025-03-15,12,23.49,Transformation,64027,85973,0,À jour,2025-12-31,42.68,Non,Non,Non
+CLI-0101,CRD-0101,45,Homme,Thiès,Services,18,300000,2025-12-30,9,20.28,Production,123565,176435,0,À jour,2025-12-31,41.19,Non,Non,Non
+CLI-0102,CRD-0102,44,Homme,Dakar,Commerce,54,200000,2025-11-13,18,16.58,Fonds de roulement,142293,57707,28,Retard 1-30 jours,2025-12-31,71.15,Oui,Non,Non
+CLI-0103,CRD-0103,63,Femme,Dakar,Services,56,250000,2025-11-17,12,24.0,Production,151579,98421,0,À jour,2025-12-31,60.63,Non,Non,Non
+CLI-0104,CRD-0104,33,Femme,Kaolack,Transformation,33,400000,2025-01-13,24,12.38,Fonds de roulement,356650,43350,0,À jour,2025-12-31,89.16,Non,Non,Non
+CLI-0105,CRD-0105,43,Femme,Dakar,Services,7,200000,2025-09-27,9,22.38,Production,74051,125949,18,Retard 1-30 jours,2025-12-31,37.03,Oui,Non,Non
+CLI-0106,CRD-0106,25,Femme,Dakar,Agriculture,62,1000000,2025-10-16,12,20.01,Fonds de roulement,529409,470591,0,À jour,2025-12-31,52.94,Non,Non,Non
+CLI-0107,CRD-0107,42,Femme,Kolda,Agriculture,29,400000,2025-06-11,6,22.79,Équipement,347226,52774,0,À jour,2025-12-31,86.81,Non,Non,Non
+CLI-0108,CRD-0108,45,Homme,Kolda,Commerce,76,400000,2025-05-09,6,20.28,Transformation,363658,36342,0,À jour,2025-12-31,90.91,Non,Non,Non
+CLI-0109,CRD-0109,39,Femme,Ziguinchor,Agriculture,25,500000,2025-01-09,15,16.43,Équipement,264645,235355,0,À jour,2025-12-31,52.93,Non,Non,Non
+CLI-0110,CRD-0110,26,Homme,Thiès,Agriculture,3,400000,2025-04-24,12,12.12,Fonds de roulement,217388,182612,85,Retard 31-90 jours,2025-12-31,54.35,Oui,Oui,Non
+CLI-0111,CRD-0111,65,Homme,Saint-Louis,Commerce,20,100000,2025-08-15,18,13.69,Production,58250,41750,0,À jour,2025-12-31,58.25,Non,Non,Non
+CLI-0112,CRD-0112,39,Femme,Saint-Louis,Commerce,11,200000,2025-12-27,12,16.61,Équipement,88243,111757,0,À jour,2025-12-31,44.12,Non,Non,Non
+CLI-0113,CRD-0113,59,Femme,Dakar,Commerce,47,400000,2025-11-13,12,21.26,Développement d'activité,331821,68179,0,À jour,2025-12-31,82.96,Non,Non,Non
+CLI-0114,CRD-0114,46,Homme,Thiès,Commerce,90,500000,2025-03-08,9,14.6,Production,189128,310872,0,À jour,2025-12-31,37.83,Non,Non,Non
+CLI-0115,CRD-0115,32,Homme,Saint-Louis,Artisanat,86,250000,2025-01-15,18,16.84,Transformation,208794,41206,0,À jour,2025-12-31,83.52,Non,Non,Non
+CLI-0116,CRD-0116,58,Homme,Kolda,Services,79,750000,2025-04-11,9,12.57,Développement d'activité,626420,123580,0,À jour,2025-12-31,83.52,Non,Non,Non
+CLI-0117,CRD-0117,23,Homme,Kaolack,Agriculture,10,500000,2025-12-10,12,19.07,Développement d'activité,338054,161946,0,À jour,2025-12-31,67.61,Non,Non,Non
+CLI-0118,CRD-0118,49,Homme,Dakar,Élevage,16,200000,2025-02-16,12,18.39,Fonds de roulement,111406,88594,27,Retard 1-30 jours,2025-12-31,55.7,Oui,Non,Non
+CLI-0119,CRD-0119,43,Homme,Kaolack,Transformation,11,250000,2025-07-31,18,20.99,Production,95027,154973,0,À jour,2025-12-31,38.01,Non,Non,Non
+CLI-0120,CRD-0120,28,Femme,Saint-Louis,Commerce,80,200000,2025-09-22,15,16.93,Développement d'activité,53695,146305,0,À jour,2025-12-31,26.85,Non,Non,Non
+CLI-0121,CRD-0121,65,Femme,Ziguinchor,Artisanat,113,500000,2025-01-15,15,19.65,Production,185587,314413,0,À jour,2025-12-31,37.12,Non,Non,Non
+CLI-0122,CRD-0122,26,Femme,Dakar,Élevage,111,200000,2025-02-23,24,12.06,Développement d'activité,92769,107231,78,Retard 31-90 jours,2025-12-31,46.38,Oui,Oui,Non
+CLI-0123,CRD-0123,52,Homme,Kaolack,Agriculture,13,1000000,2025-12-18,9,13.42,Développement d'activité,652615,347385,0,À jour,2025-12-31,65.26,Non,Non,Non
+CLI-0124,CRD-0124,21,Femme,Ziguinchor,Services,51,200000,2025-08-21,12,22.42,Production,177470,22530,0,À jour,2025-12-31,88.74,Non,Non,Non
+CLI-0125,CRD-0125,34,Femme,Thiès,Commerce,56,250000,2025-01-16,12,19.04,Fonds de roulement,214093,35907,0,À jour,2025-12-31,85.64,Non,Non,Non
+CLI-0126,CRD-0126,43,Homme,Kaolack,Commerce,1,200000,2025-04-06,12,19.22,Fonds de roulement,85495,114505,0,À jour,2025-12-31,42.75,Non,Non,Non
+CLI-0127,CRD-0127,64,Homme,Dakar,Commerce,20,150000,2025-11-20,18,21.85,Transformation,47963,102037,0,À jour,2025-12-31,31.98,Non,Non,Non
+CLI-0128,CRD-0128,40,Homme,Saint-Louis,Agriculture,119,100000,2025-10-23,6,13.97,Production,37395,62605,20,Retard 1-30 jours,2025-12-31,37.4,Oui,Non,Non
+CLI-0129,CRD-0129,49,Homme,Kaolack,Transformation,52,300000,2025-03-21,12,17.92,Équipement,134058,165942,5,Retard 1-30 jours,2025-12-31,44.69,Oui,Non,Non
+CLI-0130,CRD-0130,50,Homme,Dakar,Élevage,23,300000,2025-06-27,12,13.44,Fonds de roulement,255246,44754,0,À jour,2025-12-31,85.08,Non,Non,Non
+CLI-0131,CRD-0131,34,Femme,Sédhiou,Élevage,94,400000,2025-05-05,15,17.99,Production,102714,297286,0,À jour,2025-12-31,25.68,Non,Non,Non
+CLI-0132,CRD-0132,27,Femme,Saint-Louis,Commerce,99,300000,2025-03-03,12,19.37,Fonds de roulement,104505,195495,19,Retard 1-30 jours,2025-12-31,34.84,Oui,Non,Non
+CLI-0133,CRD-0133,64,Homme,Thiès,Agriculture,90,500000,2025-11-01,18,23.59,Fonds de roulement,444145,55855,0,À jour,2025-12-31,88.83,Non,Non,Non
+CLI-0134,CRD-0134,31,Femme,Thiès,Agriculture,43,500000,2025-12-25,24,13.71,Développement d'activité,473035,26965,0,À jour,2025-12-31,94.61,Non,Non,Non
+CLI-0135,CRD-0135,65,Femme,Kaolack,Artisanat,74,100000,2025-06-18,6,13.72,Équipement,94580,5420,0,À jour,2025-12-31,94.58,Non,Non,Non
+CLI-0136,CRD-0136,48,Femme,Saint-Louis,Services,50,200000,2025-08-17,12,17.3,Développement d'activité,106593,93407,0,À jour,2025-12-31,53.3,Non,Non,Non
+CLI-0137,CRD-0137,34,Homme,Thiès,Transformation,11,300000,2025-05-04,15,20.03,Transformation,156106,143894,0,À jour,2025-12-31,52.04,Non,Non,Non
+CLI-0138,CRD-0138,28,Femme,Kaolack,Agriculture,112,400000,2025-07-18,18,13.76,Fonds de roulement,357785,42215,0,À jour,2025-12-31,89.45,Non,Non,Non
+CLI-0139,CRD-0139,49,Homme,Dakar,Commerce,100,400000,2025-05-14,9,16.59,Production,128408,271592,24,Retard 1-30 jours,2025-12-31,32.1,Oui,Non,Non
+CLI-0140,CRD-0140,34,Homme,Dakar,Services,56,250000,2025-10-10,15,21.13,Transformation,228800,21200,0,À jour,2025-12-31,91.52,Non,Non,Non
+CLI-0141,CRD-0141,31,Homme,Sédhiou,Élevage,10,250000,2025-06-24,12,13.3,Développement d'activité,180138,69862,28,Retard 1-30 jours,2025-12-31,72.06,Oui,Non,Non
+CLI-0142,CRD-0142,64,Femme,Thiès,Commerce,66,100000,2025-02-23,15,23.52,Production,86688,13312,0,À jour,2025-12-31,86.69,Non,Non,Non
+CLI-0143,CRD-0143,54,Homme,Dakar,Agriculture,63,200000,2025-06-04,9,15.8,Transformation,56805,143195,0,À jour,2025-12-31,28.4,Non,Non,Non
+CLI-0144,CRD-0144,54,Homme,Kaolack,Élevage,58,200000,2025-03-15,24,15.99,Équipement,119352,80648,0,À jour,2025-12-31,59.68,Non,Non,Non
+CLI-0145,CRD-0145,47,Homme,Dakar,Agriculture,19,250000,2025-09-01,6,16.37,Développement d'activité,123403,126597,0,À jour,2025-12-31,49.36,Non,Non,Non
+CLI-0146,CRD-0146,42,Homme,Saint-Louis,Services,30,750000,2025-06-12,9,18.68,Développement d'activité,438851,311149,0,À jour,2025-12-31,58.51,Non,Non,Non
+CLI-0147,CRD-0147,62,Femme,Ziguinchor,Commerce,77,250000,2025-11-14,24,21.92,Développement d'activité,156486,93514,0,À jour,2025-12-31,62.59,Non,Non,Non
+CLI-0148,CRD-0148,60,Homme,Kaolack,Élevage,16,100000,2025-09-20,24,21.2,Fonds de roulement,59541,40459,18,Retard 1-30 jours,2025-12-31,59.54,Oui,Non,Non
+CLI-0149,CRD-0149,51,Femme,Dakar,Élevage,95,250000,2025-11-12,12,13.53,Transformation,100896,149104,0,À jour,2025-12-31,40.36,Non,Non,Non
+CLI-0150,CRD-0150,25,Femme,Kolda,Élevage,14,500000,2025-04-20,15,13.86,Développement d'activité,48058,451942,176,Défaut (>90 jours),2025-12-31,9.61,Oui,Oui,Oui
+CLI-0151,CRD-0151,58,Homme,Ziguinchor,Commerce,86,200000,2025-05-21,24,15.8,Fonds de roulement,55182,144818,0,À jour,2025-12-31,27.59,Non,Non,Non
+CLI-0152,CRD-0152,54,Femme,Kolda,Élevage,92,750000,2025-05-11,15,16.63,Production,274475,475525,0,À jour,2025-12-31,36.6,Non,Non,Non
+CLI-0153,CRD-0153,50,Femme,Saint-Louis,Commerce,59,300000,2025-08-20,24,14.23,Production,157921,142079,0,À jour,2025-12-31,52.64,Non,Non,Non
+CLI-0154,CRD-0154,53,Homme,Thiès,Agriculture,8,400000,2025-10-09,9,14.8,Production,257846,142154,52,Retard 31-90 jours,2025-12-31,64.46,Oui,Oui,Non
+CLI-0155,CRD-0155,62,Homme,Thiès,Élevage,73,150000,2025-10-15,24,19.55,Transformation,61129,88871,60,Retard 31-90 jours,2025-12-31,40.75,Oui,Oui,Non
+CLI-0156,CRD-0156,62,Homme,Thiès,Agriculture,115,150000,2025-08-05,12,18.51,Équipement,83616,66384,0,À jour,2025-12-31,55.74,Non,Non,Non
+CLI-0157,CRD-0157,39,Homme,Kolda,Commerce,40,300000,2025-08-24,15,20.17,Développement d'activité,123551,176449,55,Retard 31-90 jours,2025-12-31,41.18,Oui,Oui,Non
+CLI-0158,CRD-0158,52,Femme,Dakar,Commerce,94,200000,2025-08-27,9,20.3,Fonds de roulement,113201,86799,0,À jour,2025-12-31,56.6,Non,Non,Non
+CLI-0159,CRD-0159,45,Femme,Kolda,Commerce,47,400000,2025-06-13,6,14.74,Production,278257,121743,25,Retard 1-30 jours,2025-12-31,69.56,Oui,Non,Non
+CLI-0160,CRD-0160,46,Homme,Ziguinchor,Élevage,7,500000,2025-02-24,15,20.42,Production,329885,170115,0,À jour,2025-12-31,65.98,Non,Non,Non
+CLI-0161,CRD-0161,41,Homme,Ziguinchor,Commerce,23,300000,2025-06-07,18,18.56,Développement d'activité,277758,22242,0,À jour,2025-12-31,92.59,Non,Non,Non
+CLI-0162,CRD-0162,33,Homme,Saint-Louis,Artisanat,53,1000000,2025-10-14,18,21.76,Transformation,386054,613946,0,À jour,2025-12-31,38.61,Non,Non,Non
+CLI-0163,CRD-0163,30,Homme,Kolda,Commerce,106,200000,2025-05-16,9,16.38,Transformation,50561,149439,117,Défaut (>90 jours),2025-12-31,25.28,Oui,Oui,Oui
+CLI-0164,CRD-0164,58,Homme,Ziguinchor,Élevage,103,300000,2025-08-27,15,22.98,Équipement,168673,131327,7,Retard 1-30 jours,2025-12-31,56.22,Oui,Non,Non
+CLI-0165,CRD-0165,62,Femme,Saint-Louis,Services,48,200000,2025-07-22,12,15.3,Développement d'activité,49884,150116,121,Défaut (>90 jours),2025-12-31,24.94,Oui,Oui,Oui
+CLI-0166,CRD-0166,65,Homme,Dakar,Élevage,67,250000,2025-06-07,12,14.87,Équipement,86592,163408,0,À jour,2025-12-31,34.64,Non,Non,Non
+CLI-0167,CRD-0167,30,Femme,Saint-Louis,Commerce,83,250000,2025-10-26,6,15.44,Équipement,151088,98912,20,Retard 1-30 jours,2025-12-31,60.44,Oui,Non,Non
+CLI-0168,CRD-0168,58,Homme,Saint-Louis,Élevage,32,100000,2025-08-17,24,20.25,Transformation,79814,20186,0,À jour,2025-12-31,79.81,Non,Non,Non
+CLI-0169,CRD-0169,55,Homme,Saint-Louis,Commerce,97,200000,2025-06-01,12,12.71,Équipement,181957,18043,0,À jour,2025-12-31,90.98,Non,Non,Non
+CLI-0170,CRD-0170,21,Femme,Saint-Louis,Transformation,60,300000,2025-09-29,12,15.9,Développement d'activité,241726,58274,0,À jour,2025-12-31,80.58,Non,Non,Non
+CLI-0171,CRD-0171,49,Homme,Kolda,Commerce,119,200000,2025-08-20,24,17.81,Équipement,109978,90022,5,Retard 1-30 jours,2025-12-31,54.99,Oui,Non,Non
+CLI-0172,CRD-0172,39,Femme,Kaolack,Commerce,51,500000,2025-02-17,12,22.09,Équipement,117641,382359,121,Défaut (>90 jours),2025-12-31,23.53,Oui,Oui,Oui
+CLI-0173,CRD-0173,46,Homme,Saint-Louis,Agriculture,117,500000,2025-03-08,12,20.28,Développement d'activité,402983,97017,0,À jour,2025-12-31,80.6,Non,Non,Non
+CLI-0174,CRD-0174,63,Homme,Kaolack,Agriculture,43,250000,2025-10-10,9,14.4,Fonds de roulement,128084,121916,0,À jour,2025-12-31,51.23,Non,Non,Non
+CLI-0175,CRD-0175,39,Homme,Saint-Louis,Artisanat,64,300000,2025-09-17,15,19.13,Production,54514,245486,47,Retard 31-90 jours,2025-12-31,18.17,Oui,Oui,Non
+CLI-0176,CRD-0176,56,Femme,Thiès,Commerce,45,250000,2025-12-29,6,23.78,Fonds de roulement,132853,117147,0,À jour,2025-12-31,53.14,Non,Non,Non
+CLI-0177,CRD-0177,49,Homme,Ziguinchor,Agriculture,94,750000,2025-01-03,24,16.14,Développement d'activité,487319,262681,56,Retard 31-90 jours,2025-12-31,64.98,Oui,Oui,Non
+CLI-0178,CRD-0178,52,Homme,Dakar,Commerce,67,100000,2025-01-24,24,15.37,Fonds de roulement,70541,29459,5,Retard 1-30 jours,2025-12-31,70.54,Oui,Non,Non
+CLI-0179,CRD-0179,43,Homme,Sédhiou,Agriculture,66,150000,2025-02-23,24,23.98,Production,84745,65255,0,À jour,2025-12-31,56.5,Non,Non,Non
+CLI-0180,CRD-0180,21,Homme,Saint-Louis,Élevage,69,250000,2025-04-02,12,20.06,Équipement,222775,27225,0,À jour,2025-12-31,89.11,Non,Non,Non
+CLI-0181,CRD-0181,23,Femme,Kolda,Élevage,21,300000,2025-05-21,18,23.7,Production,148286,151714,46,Retard 31-90 jours,2025-12-31,49.43,Oui,Oui,Non
+CLI-0182,CRD-0182,23,Homme,Thiès,Commerce,119,500000,2025-07-21,9,16.13,Fonds de roulement,179856,320144,36,Retard 31-90 jours,2025-12-31,35.97,Oui,Oui,Non
+CLI-0183,CRD-0183,51,Femme,Kaolack,Agriculture,35,250000,2025-06-05,24,13.46,Développement d'activité,85747,164253,99,Défaut (>90 jours),2025-12-31,34.3,Oui,Oui,Oui
+CLI-0184,CRD-0184,39,Femme,Thiès,Agriculture,5,500000,2025-07-03,6,14.3,Production,346729,153271,0,À jour,2025-12-31,69.35,Non,Non,Non
+CLI-0185,CRD-0185,24,Homme,Dakar,Services,84,250000,2025-04-04,12,18.28,Développement d'activité,98922,151078,0,À jour,2025-12-31,39.57,Non,Non,Non
+CLI-0186,CRD-0186,28,Femme,Ziguinchor,Agriculture,111,400000,2025-02-10,9,17.98,Fonds de roulement,195174,204826,0,À jour,2025-12-31,48.79,Non,Non,Non
+CLI-0187,CRD-0187,39,Femme,Thiès,Commerce,30,200000,2025-05-07,24,13.26,Équipement,117705,82295,0,À jour,2025-12-31,58.85,Non,Non,Non
+CLI-0188,CRD-0188,30,Homme,Thiès,Services,88,150000,2025-02-23,9,15.6,Transformation,132905,17095,0,À jour,2025-12-31,88.6,Non,Non,Non
+CLI-0189,CRD-0189,29,Femme,Dakar,Agriculture,78,400000,2025-05-19,9,14.61,Équipement,253428,146572,0,À jour,2025-12-31,63.36,Non,Non,Non
+CLI-0190,CRD-0190,30,Homme,Kolda,Agriculture,65,400000,2025-08-28,6,12.09,Transformation,121397,278603,0,À jour,2025-12-31,30.35,Non,Non,Non
+CLI-0191,CRD-0191,48,Femme,Saint-Louis,Agriculture,8,500000,2025-03-03,12,23.63,Développement d'activité,406173,93827,0,À jour,2025-12-31,81.23,Non,Non,Non
+CLI-0192,CRD-0192,26,Femme,Kaolack,Commerce,93,300000,2025-03-27,6,16.07,Fonds de roulement,234210,65790,0,À jour,2025-12-31,78.07,Non,Non,Non
+CLI-0193,CRD-0193,30,Homme,Ziguinchor,Commerce,117,150000,2025-03-02,12,23.24,Développement d'activité,87869,62131,90,Retard 31-90 jours,2025-12-31,58.58,Oui,Oui,Non
+CLI-0194,CRD-0194,57,Homme,Saint-Louis,Commerce,15,300000,2025-06-08,12,14.06,Transformation,156966,143034,0,À jour,2025-12-31,52.32,Non,Non,Non
+CLI-0195,CRD-0195,46,Homme,Ziguinchor,Agriculture,107,200000,2025-01-05,6,16.95,Transformation,52113,147887,0,À jour,2025-12-31,26.06,Non,Non,Non
+CLI-0196,CRD-0196,45,Homme,Dakar,Artisanat,107,250000,2025-09-24,12,18.41,Développement d'activité,91449,158551,0,À jour,2025-12-31,36.58,Non,Non,Non
+CLI-0197,CRD-0197,25,Femme,Kaolack,Agriculture,10,300000,2025-09-14,12,12.52,Développement d'activité,107710,192290,12,Retard 1-30 jours,2025-12-31,35.9,Oui,Non,Non
+CLI-0198,CRD-0198,64,Femme,Ziguinchor,Commerce,112,300000,2025-07-18,12,17.59,Transformation,180018,119982,0,À jour,2025-12-31,60.01,Non,Non,Non
+CLI-0199,CRD-0199,63,Femme,Kaolack,Agriculture,119,300000,2025-11-06,12,19.33,Équipement,202575,97425,0,À jour,2025-12-31,67.53,Non,Non,Non
+CLI-0200,CRD-0200,35,Femme,Dakar,Commerce,66,300000,2025-10-15,18,17.06,Développement d'activité,108165,191835,0,À jour,2025-12-31,36.06,Non,Non,Non
+CLI-0201,CRD-0201,55,Homme,Kolda,Agriculture,74,200000,2025-02-06,18,12.09,Production,92241,107759,0,À jour,2025-12-31,46.12,Non,Non,Non
+CLI-0202,CRD-0202,64,Homme,Dakar,Agriculture,93,300000,2025-03-22,15,14.45,Développement d'activité,217311,82689,0,À jour,2025-12-31,72.44,Non,Non,Non
+CLI-0203,CRD-0203,28,Homme,Dakar,Artisanat,14,300000,2025-02-18,18,19.3,Fonds de roulement,149225,150775,0,À jour,2025-12-31,49.74,Non,Non,Non
+CLI-0204,CRD-0204,49,Homme,Kolda,Commerce,118,400000,2025-08-08,6,21.74,Développement d'activité,346584,53416,0,À jour,2025-12-31,86.65,Non,Non,Non
+CLI-0205,CRD-0205,21,Femme,Thiès,Transformation,59,400000,2025-06-23,9,19.91,Fonds de roulement,283074,116926,0,À jour,2025-12-31,70.77,Non,Non,Non
+CLI-0206,CRD-0206,24,Femme,Kolda,Commerce,62,750000,2025-05-18,12,13.32,Production,545907,204093,0,À jour,2025-12-31,72.79,Non,Non,Non
+CLI-0207,CRD-0207,30,Homme,Kaolack,Commerce,53,150000,2025-07-03,6,13.66,Transformation,83790,66210,0,À jour,2025-12-31,55.86,Non,Non,Non
+CLI-0208,CRD-0208,26,Homme,Saint-Louis,Commerce,114,250000,2025-05-07,12,13.09,Équipement,52455,197545,38,Retard 31-90 jours,2025-12-31,20.98,Oui,Oui,Non
+CLI-0209,CRD-0209,63,Homme,Sédhiou,Agriculture,66,150000,2025-02-18,18,16.25,Fonds de roulement,77186,72814,0,À jour,2025-12-31,51.46,Non,Non,Non
+CLI-0210,CRD-0210,40,Femme,Kaolack,Commerce,6,750000,2025-12-03,15,15.83,Production,686379,63621,0,À jour,2025-12-31,91.52,Non,Non,Non
+CLI-0211,CRD-0211,58,Homme,Ziguinchor,Commerce,104,150000,2025-11-19,24,19.59,Transformation,46892,103108,24,Retard 1-30 jours,2025-12-31,31.26,Oui,Non,Non
+CLI-0212,CRD-0212,51,Homme,Dakar,Services,104,200000,2025-05-21,12,14.63,Équipement,88010,111990,38,Retard 31-90 jours,2025-12-31,44.0,Oui,Oui,Non
+CLI-0213,CRD-0213,48,Femme,Sédhiou,Agriculture,36,300000,2025-08-31,18,16.01,Production,175208,124792,0,À jour,2025-12-31,58.4,Non,Non,Non
+CLI-0214,CRD-0214,56,Femme,Dakar,Transformation,98,200000,2025-01-19,9,22.05,Équipement,165495,34505,0,À jour,2025-12-31,82.75,Non,Non,Non
+CLI-0215,CRD-0215,46,Homme,Ziguinchor,Commerce,15,300000,2025-06-20,18,20.14,Équipement,213428,86572,0,À jour,2025-12-31,71.14,Non,Non,Non
+CLI-0216,CRD-0216,40,Femme,Kolda,Commerce,74,750000,2025-10-13,24,17.18,Fonds de roulement,292229,457771,0,À jour,2025-12-31,38.96,Non,Non,Non
+CLI-0217,CRD-0217,46,Homme,Kolda,Agriculture,7,150000,2025-04-28,18,13.1,Production,48371,101629,0,À jour,2025-12-31,32.25,Non,Non,Non
+CLI-0218,CRD-0218,47,Homme,Thiès,Commerce,35,200000,2025-02-26,15,19.86,Fonds de roulement,54019,145981,0,À jour,2025-12-31,27.01,Non,Non,Non
+CLI-0219,CRD-0219,29,Homme,Saint-Louis,Agriculture,53,400000,2025-01-17,12,14.9,Production,335845,64155,0,À jour,2025-12-31,83.96,Non,Non,Non
+CLI-0220,CRD-0220,44,Homme,Sédhiou,Agriculture,66,100000,2025-12-19,12,20.92,Production,43590,56410,0,À jour,2025-12-31,43.59,Non,Non,Non
+CLI-0221,CRD-0221,33,Femme,Ziguinchor,Transformation,47,300000,2025-07-24,12,16.1,Équipement,128964,171036,5,Retard 1-30 jours,2025-12-31,42.99,Oui,Non,Non
+CLI-0222,CRD-0222,23,Femme,Kaolack,Artisanat,120,250000,2025-01-24,24,18.01,Fonds de roulement,129423,120577,0,À jour,2025-12-31,51.77,Non,Non,Non
+CLI-0223,CRD-0223,46,Femme,Kaolack,Commerce,60,100000,2025-01-23,15,13.15,Production,8297,91703,129,Défaut (>90 jours),2025-12-31,8.3,Oui,Oui,Oui
+CLI-0224,CRD-0224,55,Homme,Ziguinchor,Commerce,43,400000,2025-07-14,12,12.61,Transformation,118992,281008,2,Retard 1-30 jours,2025-12-31,29.75,Oui,Non,Non
+CLI-0225,CRD-0225,24,Femme,Saint-Louis,Agriculture,78,100000,2025-01-21,9,19.83,Fonds de roulement,27183,72817,0,À jour,2025-12-31,27.18,Non,Non,Non
+CLI-0226,CRD-0226,57,Femme,Saint-Louis,Élevage,105,100000,2025-12-03,6,22.43,Développement d'activité,36930,63070,0,À jour,2025-12-31,36.93,Non,Non,Non
+CLI-0227,CRD-0227,45,Femme,Dakar,Élevage,36,250000,2025-04-04,12,20.38,Production,162184,87816,0,À jour,2025-12-31,64.87,Non,Non,Non
+CLI-0228,CRD-0228,65,Femme,Ziguinchor,Élevage,45,100000,2025-10-19,15,15.56,Équipement,77195,22805,0,À jour,2025-12-31,77.2,Non,Non,Non
+CLI-0229,CRD-0229,47,Homme,Dakar,Artisanat,110,250000,2025-05-26,15,15.51,Production,180270,69730,0,À jour,2025-12-31,72.11,Non,Non,Non
+CLI-0230,CRD-0230,26,Homme,Dakar,Services,76,150000,2025-04-12,15,20.81,Développement d'activité,48106,101894,0,À jour,2025-12-31,32.07,Non,Non,Non
+CLI-0231,CRD-0231,56,Femme,Thiès,Élevage,8,150000,2025-09-09,12,20.76,Fonds de roulement,94183,55817,21,Retard 1-30 jours,2025-12-31,62.79,Oui,Non,Non
+CLI-0232,CRD-0232,59,Homme,Sédhiou,Élevage,11,300000,2025-04-07,15,19.29,Transformation,33085,266915,167,Défaut (>90 jours),2025-12-31,11.03,Oui,Oui,Oui
+CLI-0233,CRD-0233,61,Homme,Kaolack,Transformation,28,250000,2025-09-18,12,15.54,Équipement,159990,90010,0,À jour,2025-12-31,64.0,Non,Non,Non
+CLI-0234,CRD-0234,45,Femme,Ziguinchor,Commerce,94,500000,2025-01-22,6,16.04,Transformation,205198,294802,0,À jour,2025-12-31,41.04,Non,Non,Non
+CLI-0235,CRD-0235,21,Homme,Ziguinchor,Agriculture,52,200000,2025-10-29,12,16.44,Équipement,137700,62300,0,À jour,2025-12-31,68.85,Non,Non,Non
+CLI-0236,CRD-0236,63,Homme,Kolda,Transformation,22,400000,2025-02-06,6,16.75,Équipement,182547,217453,0,À jour,2025-12-31,45.64,Non,Non,Non
+CLI-0237,CRD-0237,28,Femme,Kolda,Artisanat,22,150000,2025-03-18,6,18.83,Production,92139,57861,8,Retard 1-30 jours,2025-12-31,61.43,Oui,Non,Non
+CLI-0238,CRD-0238,49,Femme,Thiès,Agriculture,57,300000,2025-10-19,12,20.86,Équipement,146120,153880,73,Retard 31-90 jours,2025-12-31,48.71,Oui,Oui,Non
+CLI-0239,CRD-0239,29,Homme,Saint-Louis,Agriculture,47,100000,2025-04-28,18,20.65,Transformation,63917,36083,0,À jour,2025-12-31,63.92,Non,Non,Non
+CLI-0240,CRD-0240,44,Homme,Sédhiou,Commerce,109,100000,2025-02-04,18,22.96,Production,29191,70809,0,À jour,2025-12-31,29.19,Non,Non,Non
+CLI-0241,CRD-0241,65,Homme,Dakar,Services,93,1000000,2025-07-28,18,21.64,Fonds de roulement,301501,698499,0,À jour,2025-12-31,30.15,Non,Non,Non
+CLI-0242,CRD-0242,64,Femme,Dakar,Élevage,88,300000,2025-08-14,24,13.55,Équipement,201077,98923,0,À jour,2025-12-31,67.03,Non,Non,Non
+CLI-0243,CRD-0243,64,Femme,Dakar,Transformation,78,200000,2025-04-08,24,18.97,Transformation,169077,30923,0,À jour,2025-12-31,84.54,Non,Non,Non
+CLI-0244,CRD-0244,28,Femme,Kolda,Commerce,58,300000,2025-01-25,12,16.84,Équipement,138681,161319,0,À jour,2025-12-31,46.23,Non,Non,Non
+CLI-0245,CRD-0245,31,Femme,Kolda,Agriculture,83,250000,2025-03-12,9,15.68,Fonds de roulement,179476,70524,0,À jour,2025-12-31,71.79,Non,Non,Non
+CLI-0246,CRD-0246,30,Homme,Ziguinchor,Commerce,112,300000,2025-10-16,9,18.64,Transformation,229550,70450,7,Retard 1-30 jours,2025-12-31,76.52,Oui,Non,Non
+CLI-0247,CRD-0247,36,Homme,Kolda,Services,53,1000000,2025-11-18,9,17.15,Transformation,300793,699207,0,À jour,2025-12-31,30.08,Non,Non,Non
+CLI-0248,CRD-0248,59,Femme,Thiès,Agriculture,12,400000,2025-05-11,12,22.99,Fonds de roulement,332943,67057,0,À jour,2025-12-31,83.24,Non,Non,Non
+CLI-0249,CRD-0249,33,Femme,Dakar,Commerce,45,200000,2025-10-28,6,22.53,Production,162249,37751,0,À jour,2025-12-31,81.12,Non,Non,Non
+CLI-0250,CRD-0250,25,Femme,Sédhiou,Artisanat,100,200000,2025-01-29,9,13.48,Transformation,152875,47125,0,À jour,2025-12-31,76.44,Non,Non,Non
+CLI-0251,CRD-0251,47,Homme,Thiès,Agriculture,17,300000,2025-06-04,18,16.11,Fonds de roulement,193784,106216,0,À jour,2025-12-31,64.59,Non,Non,Non
+CLI-0252,CRD-0252,36,Femme,Saint-Louis,Commerce,75,400000,2025-06-17,18,16.41,Fonds de roulement,262395,137605,0,À jour,2025-12-31,65.6,Non,Non,Non
+CLI-0253,CRD-0253,45,Homme,Kaolack,Services,81,250000,2025-09-24,15,17.9,Développement d'activité,77784,172216,0,À jour,2025-12-31,31.11,Non,Non,Non
+CLI-0254,CRD-0254,25,Femme,Dakar,Élevage,70,200000,2025-08-14,15,13.54,Production,179088,20912,0,À jour,2025-12-31,89.54,Non,Non,Non
+CLI-0255,CRD-0255,33,Femme,Kaolack,Élevage,45,300000,2025-09-02,9,14.46,Développement d'activité,108547,191453,0,À jour,2025-12-31,36.18,Non,Non,Non
+CLI-0256,CRD-0256,61,Homme,Kaolack,Agriculture,14,400000,2025-12-19,9,19.21,Équipement,163226,236774,0,À jour,2025-12-31,40.81,Non,Non,Non
+CLI-0257,CRD-0257,59,Femme,Kaolack,Agriculture,113,200000,2025-10-15,12,16.94,Fonds de roulement,73224,126776,0,À jour,2025-12-31,36.61,Non,Non,Non
+CLI-0258,CRD-0258,43,Femme,Ziguinchor,Commerce,6,250000,2025-12-28,18,12.08,Transformation,140741,109259,0,À jour,2025-12-31,56.3,Non,Non,Non
+CLI-0259,CRD-0259,47,Femme,Thiès,Commerce,33,400000,2025-11-02,12,20.65,Équipement,131330,268670,56,Retard 31-90 jours,2025-12-31,32.83,Oui,Oui,Non
+CLI-0260,CRD-0260,47,Homme,Kolda,Transformation,98,300000,2025-06-06,12,12.92,Développement d'activité,184082,115918,0,À jour,2025-12-31,61.36,Non,Non,Non
+CLI-0261,CRD-0261,27,Femme,Kolda,Commerce,8,300000,2025-11-03,24,14.99,Transformation,161944,138056,16,Retard 1-30 jours,2025-12-31,53.98,Oui,Non,Non
+CLI-0262,CRD-0262,24,Homme,Kaolack,Agriculture,88,750000,2025-11-02,6,15.36,Production,451512,298488,23,Retard 1-30 jours,2025-12-31,60.2,Oui,Non,Non
+CLI-0263,CRD-0263,26,Homme,Ziguinchor,Agriculture,99,200000,2025-09-27,24,18.73,Équipement,104217,95783,0,À jour,2025-12-31,52.11,Non,Non,Non
+CLI-0264,CRD-0264,49,Homme,Sédhiou,Services,97,400000,2025-09-18,6,21.61,Équipement,217492,182508,0,À jour,2025-12-31,54.37,Non,Non,Non
+CLI-0265,CRD-0265,58,Homme,Dakar,Commerce,102,400000,2025-01-03,18,13.75,Production,230360,169640,0,À jour,2025-12-31,57.59,Non,Non,Non
+CLI-0266,CRD-0266,61,Homme,Kaolack,Commerce,110,250000,2025-10-13,12,22.27,Transformation,82423,167577,0,À jour,2025-12-31,32.97,Non,Non,Non
+CLI-0267,CRD-0267,30,Femme,Kaolack,Artisanat,9,300000,2025-06-01,24,12.52,Transformation,204560,95440,0,À jour,2025-12-31,68.19,Non,Non,Non
+CLI-0268,CRD-0268,59,Femme,Kolda,Agriculture,109,400000,2025-11-04,12,21.43,Équipement,206793,193207,0,À jour,2025-12-31,51.7,Non,Non,Non
+CLI-0269,CRD-0269,29,Femme,Kaolack,Agriculture,96,200000,2025-04-14,6,12.63,Développement d'activité,77402,122598,0,À jour,2025-12-31,38.7,Non,Non,Non
+CLI-0270,CRD-0270,35,Femme,Saint-Louis,Agriculture,1,250000,2025-02-27,18,21.55,Production,96871,153129,82,Retard 31-90 jours,2025-12-31,38.75,Oui,Oui,Non
+CLI-0271,CRD-0271,33,Homme,Sédhiou,Commerce,84,500000,2025-01-26,9,19.25,Développement d'activité,252409,247591,0,À jour,2025-12-31,50.48,Non,Non,Non
+CLI-0272,CRD-0272,63,Homme,Thiès,Transformation,98,100000,2025-08-26,12,17.93,Équipement,29760,70240,0,À jour,2025-12-31,29.76,Non,Non,Non
+CLI-0273,CRD-0273,51,Femme,Sédhiou,Artisanat,75,400000,2025-01-29,12,14.02,Équipement,113515,286485,116,Défaut (>90 jours),2025-12-31,28.38,Oui,Oui,Oui
+CLI-0274,CRD-0274,43,Homme,Saint-Louis,Commerce,58,500000,2025-07-18,18,13.44,Fonds de roulement,234563,265437,0,À jour,2025-12-31,46.91,Non,Non,Non
+CLI-0275,CRD-0275,23,Femme,Ziguinchor,Transformation,72,400000,2025-09-09,6,12.17,Développement d'activité,237404,162596,0,À jour,2025-12-31,59.35,Non,Non,Non
+CLI-0276,CRD-0276,38,Femme,Dakar,Élevage,38,300000,2025-05-25,24,19.4,Développement d'activité,216112,83888,15,Retard 1-30 jours,2025-12-31,72.04,Oui,Non,Non
+CLI-0277,CRD-0277,54,Homme,Thiès,Agriculture,104,100000,2025-06-10,9,12.94,Production,33087,66913,21,Retard 1-30 jours,2025-12-31,33.09,Oui,Non,Non
+CLI-0278,CRD-0278,38,Homme,Dakar,Élevage,56,150000,2025-12-18,9,23.29,Fonds de roulement,46091,103909,0,À jour,2025-12-31,30.73,Non,Non,Non
+CLI-0279,CRD-0279,23,Femme,Ziguinchor,Commerce,32,100000,2025-03-30,15,15.54,Fonds de roulement,26039,73961,0,À jour,2025-12-31,26.04,Non,Non,Non
+CLI-0280,CRD-0280,50,Homme,Thiès,Commerce,14,400000,2025-01-21,9,12.39,Développement d'activité,182598,217402,72,Retard 31-90 jours,2025-12-31,45.65,Oui,Oui,Non
+CLI-0281,CRD-0281,31,Femme,Ziguinchor,Commerce,105,500000,2025-08-16,18,15.22,Développement d'activité,245418,254582,0,À jour,2025-12-31,49.08,Non,Non,Non
+CLI-0282,CRD-0282,48,Homme,Saint-Louis,Agriculture,105,200000,2025-07-21,12,12.98,Production,102255,97745,0,À jour,2025-12-31,51.13,Non,Non,Non
+CLI-0283,CRD-0283,32,Homme,Kolda,Artisanat,61,200000,2025-07-26,12,21.28,Développement d'activité,110649,89351,0,À jour,2025-12-31,55.32,Non,Non,Non
+CLI-0284,CRD-0284,55,Femme,Kolda,Commerce,84,750000,2025-02-18,18,18.82,Production,470405,279595,0,À jour,2025-12-31,62.72,Non,Non,Non
+CLI-0285,CRD-0285,40,Femme,Thiès,Commerce,36,250000,2025-12-31,12,20.17,Développement d'activité,113461,136539,0,À jour,2025-12-31,45.38,Non,Non,Non
+CLI-0286,CRD-0286,51,Homme,Ziguinchor,Commerce,87,100000,2025-09-27,12,22.86,Production,54562,45438,0,À jour,2025-12-31,54.56,Non,Non,Non
+CLI-0287,CRD-0287,36,Femme,Dakar,Commerce,52,500000,2025-07-15,9,14.54,Production,255048,244952,0,À jour,2025-12-31,51.01,Non,Non,Non
+CLI-0288,CRD-0288,24,Homme,Ziguinchor,Artisanat,25,250000,2025-09-14,12,23.5,Transformation,153617,96383,0,À jour,2025-12-31,61.45,Non,Non,Non
+CLI-0289,CRD-0289,24,Homme,Dakar,Transformation,68,400000,2025-05-19,18,12.94,Fonds de roulement,131320,268680,168,Défaut (>90 jours),2025-12-31,32.83,Oui,Oui,Oui
+CLI-0290,CRD-0290,40,Femme,Thiès,Élevage,39,150000,2025-01-04,18,18.46,Fonds de roulement,44681,105319,0,À jour,2025-12-31,29.79,Non,Non,Non
+CLI-0291,CRD-0291,42,Femme,Ziguinchor,Élevage,36,100000,2025-05-15,6,17.61,Développement d'activité,57958,42042,0,À jour,2025-12-31,57.96,Non,Non,Non
+CLI-0292,CRD-0292,29,Femme,Sédhiou,Commerce,19,200000,2025-10-31,6,17.62,Production,92396,107604,0,À jour,2025-12-31,46.2,Non,Non,Non
+CLI-0293,CRD-0293,23,Femme,Thiès,Agriculture,94,100000,2025-06-01,12,12.74,Fonds de roulement,64372,35628,0,À jour,2025-12-31,64.37,Non,Non,Non
+CLI-0294,CRD-0294,35,Homme,Dakar,Élevage,108,250000,2025-12-31,12,23.82,Équipement,163236,86764,0,À jour,2025-12-31,65.29,Non,Non,Non
+CLI-0295,CRD-0295,44,Homme,Kolda,Services,17,200000,2025-05-21,12,14.08,Transformation,144116,55884,0,À jour,2025-12-31,72.06,Non,Non,Non
+CLI-0296,CRD-0296,36,Femme,Dakar,Services,11,400000,2025-06-25,6,16.95,Transformation,235887,164113,2,Retard 1-30 jours,2025-12-31,58.97,Oui,Non,Non
+CLI-0297,CRD-0297,21,Femme,Ziguinchor,Artisanat,73,250000,2025-04-02,12,14.61,Développement d'activité,189829,60171,0,À jour,2025-12-31,75.93,Non,Non,Non
+CLI-0298,CRD-0298,51,Femme,Saint-Louis,Transformation,77,100000,2025-09-09,9,22.64,Équipement,25036,74964,0,À jour,2025-12-31,25.04,Non,Non,Non
+CLI-0299,CRD-0299,21,Homme,Ziguinchor,Agriculture,88,250000,2025-01-22,24,15.95,Fonds de roulement,104913,145087,0,À jour,2025-12-31,41.97,Non,Non,Non
+CLI-0300,CRD-0300,41,Femme,Kaolack,Transformation,49,750000,2025-05-07,15,12.85,Équipement,440981,309019,80,Retard 31-90 jours,2025-12-31,58.8,Oui,Oui,Non
